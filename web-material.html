@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development | StudyMate AI</title>
+    <link rel="stylesheet" href="web-material.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="study-material.html" class="back-btn">← All Subjects</a>
+        <h2>💜 StudyMate AI</h2>
+        <span class="nav-label">LEARN • BUILD • GROW</span>
+    </nav>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="tag">YOUR CODING JOURNEY STARTS HERE</span>
+                <h1>Build Your Skills.<br>
+                    <span>Build The Web.</span>
+                </h1>
+                <p>
+                    Learn how websites work, practice coding and turn
+                    your creative ideas into real web projects.
+                </p>
+                <a href="#learning-path" class="primary-btn">
+                    Explore Learning ↓
+                </a>
+            </div>
+
+            <div class="code-illustration">
+                <div class="code-top">
+                    <span></span><span></span><span></span>
+                    <p>index.html</p>
+                </div>
+                <div class="code-content">
+                    <p><span class="pink">&lt;html&gt;</span></p>
+                    <p class="indent"><span class="purple">&lt;h1&gt;</span></p>
+                    <p class="indent2">Hello, Developer!</p>
+                    <p class="indent"><span class="purple">&lt;/h1&gt;</span></p>
+                    <p><span class="pink">&lt;/html&gt;</span></p>
+                    <div class="cursor"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="learning-path" class="learning-section">
+            <div class="section-heading">
+                <span class="tag">LEARNING RESOURCES</span>
+                <h2>Your Web Development Roadmap</h2>
+                <p>Choose a topic and start learning at your own pace.</p>
+            </div>
+
+            <div class="topic-list">
+
+                <article class="topic-card">
+                    <div class="topic-icon html-icon">🌐</div>
+                    <div class="topic-info">
+                        <span class="topic-number">01 / HTML</span>
+                        <h3>HTML Fundamentals</h3>
+                        <p>Learn page structure, elements, forms and semantic HTML.</p>
+                        <button onclick="showMessage('HTML Fundamentals')">
+                            Explore Topic ↗
+                        </button>
+                    </div>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon css-icon">🎨</div>
+                    <div class="topic-info">
+                        <span class="topic-number">02 / CSS</span>
+                        <h3>CSS & Web Design</h3>
+                        <p>Master layouts, colors, animations and responsive design.</p>
+                        <button onclick="showMessage('CSS & Web Design')">
+                            Explore Topic ↗
+                        </button>
+                    </div>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon js-icon">⚡</div>
+                    <div class="topic-info">
+                        <span class="topic-number">03 / JS</span>
+                        <h3>JavaScript Basics</h3>
+                        <p>Understand variables, functions, events and interactivity.</p>
+                        <button onclick="showMessage('JavaScript Basics')">
+                            Explore Topic ↗
+                        </button>
+                    </div>
+                </article>
+
+                <article class="topic-card">
+                    <div class="topic-icon project-icon">🚀</div>
+                    <div class="topic-info">
+                        <span class="topic-number">04 / PROJECTS</span>
+                        <h3>Mini Web Projects</h3>
+                        <p>Apply your knowledge by creating interactive websites.</p>
+                        <button onclick="showMessage('Mini Web Projects')">
+                            Explore Topic ↗
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+            <div id="message" class="message"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made for curious minds 💜 | StudyMate AI © 2026</p>
+    </footer>
+
+    <script>
+        function showMessage(topic) {
+            document.getElementById("message").textContent =
+                topic + " — learning resources coming soon!";
+        }
+    </script>
+
+</body>
+</html>

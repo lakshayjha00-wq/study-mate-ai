@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths Quiz | StudyMate AI</title>
+    <link rel="stylesheet" href="math-quiz.css">
+</head>
+
+<body>
+
+    <h1>🧠 Mathematics Quiz</h1>
+    <p>Test your mathematics knowledge!</p>
+
+    <div id="quizBox">
+        <h2 id="question">What is 5 + 7?</h2>
+
+        <div id="options">
+            <button onclick="checkAnswer(10)">10</button>
+            <button onclick="checkAnswer(12)">12</button>
+            <button onclick="checkAnswer(15)">15</button>
+            <button onclick="checkAnswer(20)">20</button>
+        </div>
+
+        <p id="feedback"></p>
+
+        <button id="nextBtn" onclick="nextQuestion()" hidden>
+            Next Question →
+        </button>
+    </div>
+
+    <h3 id="score">Score: 0</h3>
+
+    <button type="button" onclick="window.location.assign('./math-materials.html')">
+        ← Back to Mathematics
+    </button>
+
+    <script src="math-quiz.js"></script>
+</body>
+
+</html>

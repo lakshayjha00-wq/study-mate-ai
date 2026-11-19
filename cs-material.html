@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science | StudyMate AI</title>
+    <link rel="stylesheet" href="cs-material.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>💜 StudyMate AI</h2>
+        <a href="study-material.html" class="back-btn">← Back to Subjects</a>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="subject-icon">💻</div>
+            <h1>Computer Science</h1>
+            <p>Learn concepts, revise important topics and test your knowledge.</p>
+        </section>
+
+        <section class="materials">
+            <h2>Explore Your Learning Resources</h2>
+
+            <div class="material-grid">
+
+                <div class="material-card">
+                    <div class="icon">📘</div>
+                    <h3>Study Notes</h3>
+                    <p>Organize your Computer Science notes and important concepts.</p>
+                    <button onclick="showMessage('Study Notes')">
+                        Explore Notes
+                    </button>
+                </div>
+
+                <div class="material-card">
+                    <div class="icon">📝</div>
+                    <h3>Practice Quiz</h3>
+                    <p>Test your understanding with interactive questions.</p>
+                    <button onclick="showMessage('Practice Quiz')">
+                        Start Quiz
+                    </button>
+                </div>
+
+                <div class="material-card">
+                    <div class="icon">🤖</div>
+                    <h3>AI Learning Assistant</h3>
+                    <p>Get help understanding difficult Computer Science concepts.</p>
+                    <a href="ai-assistant.html" class="card-btn">
+                        Ask AI
+                    </a>
+                </div>
+
+                <div class="material-card">
+                    <div class="icon">📚</div>
+                    <h3>Important Topics</h3>
+                    <p>Explore programming, algorithms, operating systems and more.</p>
+                    <button onclick="showMessage('Important Topics')">
+                        Explore Topics
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <div id="message" class="message"></div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 StudyMate AI | Learn Smarter 💜</p>
+    </footer>
+
+    <script>
+        function showMessage(section) {
+            document.getElementById("message").textContent =
+                section + " section will be available soon!";
+        }
+    </script>
+
+</body>
+</html>

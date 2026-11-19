@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBMS | StudyMate AI</title>
+    <link rel="stylesheet" href="dbms-material.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="brand">💜 StudyMate AI</div>
+        <a href="study-material.html" class="back-btn">← Back to Subjects</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-text">
+                <span class="eyebrow">DATABASE LEARNING CENTER</span>
+                <h1>Database Management <span>System</span></h1>
+                <p>
+                    Understand how data is stored, organized and managed.
+                    Build a strong foundation in database concepts and SQL.
+                </p>
+                <a href="#resources" class="hero-btn">Explore Resources ↓</a>
+            </div>
+
+            <div class="database-visual">
+                <div class="db-cylinder">🗄️</div>
+                <div class="db-label">DATABASE</div>
+                <div class="db-line"></div>
+                <div class="db-tags">
+                    <span>SQL</span>
+                    <span>Tables</span>
+                    <span>Queries</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="overview">
+            <div>
+                <span class="overview-label">YOUR SUBJECT</span>
+                <h2>DBMS Learning Hub</h2>
+                <p>Choose a resource to continue your learning journey.</p>
+            </div>
+            <div class="subject-badge">📚 Core Computer Science</div>
+        </section>
+
+        <section id="resources" class="resources">
+
+            <article class="resource-card">
+                <div class="resource-top">
+                    <span class="resource-icon">📖</span>
+                    <span class="resource-number">01</span>
+                </div>
+                <h3>DBMS Notes</h3>
+                <p>Learn database architecture, data models and normalization.</p>
+                <button onclick="showMessage('DBMS Notes')">Explore Notes ↗</button>
+            </article>
+
+            <article class="resource-card">
+                <div class="resource-top">
+                    <span class="resource-icon">⌨️</span>
+                    <span class="resource-number">02</span>
+                </div>
+                <h3>SQL Practice</h3>
+                <p>Understand SELECT, INSERT, UPDATE, DELETE and SQL queries.</p>
+                <button onclick="showMessage('SQL Practice')">Practice SQL ↗</button>
+            </article>
+
+            <article class="resource-card">
+                <div class="resource-top">
+                    <span class="resource-icon">📝</span>
+                    <span class="resource-number">03</span>
+                </div>
+                <h3>DBMS Quiz</h3>
+                <p>Check your knowledge of keys, relationships and transactions.</p>
+                <button onclick="showMessage('DBMS Quiz')">Start Quiz ↗</button>
+            </article>
+
+            <article class="resource-card">
+                <div class="resource-top">
+                    <span class="resource-icon">🔗</span>
+                    <span class="resource-number">04</span>
+                </div>
+                <h3>ER Diagrams</h3>
+                <p>Explore entities, attributes, relationships and database design.</p>
+                <button onclick="showMessage('ER Diagrams')">Explore Diagrams ↗</button>
+            </article>
+
+        </section>
+
+        <div id="message" class="message"></div>
+
+    </main>
+
+    <footer>
+        <p>StudyMate AI © 2026 | Learn Smarter, Every Day 💜</p>
+    </footer>
+
+    <script>
+        function showMessage(resource) {
+            document.getElementById("message").textContent =
+                resource + " — learning resources coming soon!";
+        }
+    </script>
+
+</body>
+</html>

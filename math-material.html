@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics | StudyMate AI</title>
+    <link rel="stylesheet" href="math-material.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>💜 StudyMate AI</h2>
+        <a href="study-material.html" class="back-btn">← All Subjects</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">MATHEMATICS LEARNING HUB</span>
+                <h1>Make Maths <span>Easy.</span></h1>
+                <p>
+                    Understand formulas, practice problems and
+                    strengthen your mathematical concepts step by step.
+                </p>
+                <a href="#resources" class="primary-btn">Start Learning ↓</a>
+            </div>
+
+            <div class="math-visual">
+                <div class="equation">a² + b² = c²</div>
+                <div class="math-symbols">
+                    <span>∑</span>
+                    <span>π</span>
+                    <span>√x</span>
+                    <span>÷</span>
+                </div>
+                <p>Think • Solve • Learn</p>
+            </div>
+        </section>
+
+        <section id="resources" class="resources">
+            <div class="section-heading">
+                <span class="eyebrow">YOUR RESOURCES</span>
+                <h2>Explore Mathematics</h2>
+                <p>Choose what you want to study today.</p>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card notes-card">
+                    <div class="card-icon">📘</div>
+                    <span class="card-label">LEARN</span>
+                    <h3>Mathematics Notes</h3>
+                    <p>Revise important formulas, concepts and definitions.</p>
+                    <button onclick="showMessage('Mathematics Notes')">
+                        Explore Notes →
+                    </button>
+                </article>
+
+                <article class="resource-card quiz-card">
+                    <div class="card-icon">📝</div>
+                    <span class="card-label">TEST YOURSELF</span>
+                    <h3>Mathematics Quiz</h3>
+                    <p>Answer MCQs, check your score and improve your knowledge.</p>
+                    <a href="math-quiz.html" class="card-btn">
+                        Start Quiz →
+                    </a>
+                </article>
+
+                <article class="resource-card practice-card">
+                    <div class="card-icon">✏️</div>
+                    <span class="card-label">PRACTICE</span>
+                    <h3>Practice Problems</h3>
+                    <p>Build problem-solving skills with mathematical questions.</p>
+                    <button onclick="showMessage('Practice Problems')">
+                        Practice Now →
+                    </button>
+                </article>
+
+                <article class="resource-card formula-card">
+                    <div class="card-icon">🔢</div>
+                    <span class="card-label">QUICK REVISION</span>
+                    <h3>Formula Collection</h3>
+                    <p>Keep important formulas handy for faster revision.</p>
+                    <button onclick="showMessage('Formula Collection')">
+                        View Formulas →
+                    </button>
+                </article>
+
+            </div>
+
+            <div id="message" class="message"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>StudyMate AI © 2026 | Learn Smarter, Every Day 💜</p>
+    </footer>
+
+    <script>
+        function showMessage(resource) {
+            document.getElementById("message").textContent =
+                resource + " — learning resources coming soon!";
+        }
+    </script>
+
+</body>
+</html>

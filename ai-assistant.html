@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - StudyMate AI</title>
+
+    <link rel="stylesheet" href="ai-assistant.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            StudyMate <span>AI</span>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+            <a href="study-material.html">📚 Study Material</a>
+            <a href="ai-assistant.html" class="active">🤖 AI Assistant</a>
+            <a href="summary-quiz.html">📝 Summarizer & Quiz</a>
+            <a href="study-planner.html">📅 Study Planner</a>
+            <a href="progress.html">📊 Progress</a>
+            <a href="index.html">🚪 Logout</a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="page-header">
+            <div>
+                <h1>AI Assistant 🤖</h1>
+                <p>Ask anything related to your studies</p>
+            </div>
+
+            <div class="profile">
+                👩‍🎓
+                <span>Student</span>
+            </div>
+        </header>
+
+
+        <!-- AI Intro -->
+        <section class="ai-intro">
+
+            <div class="ai-icon">
+                🤖
+            </div>
+
+            <div>
+                <h2>Hey! I'm your StudyMate AI 👋</h2>
+
+                <p>
+                    I can help you understand concepts, solve questions,
+                    explain difficult topics and prepare for exams
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Chat Box -->
+        <section class="chat-container">
+
+            <div class="chat-header">
+                <div>
+                    <h3>StudyMate Assistant</h3>
+                    <span>● Online</span>
+                </div>
+            </div>
+
+
+            <!-- Messages -->
+            <div class="chat-messages">
+
+                <div class="message ai-message">
+                    <div class="avatar">🤖</div>
+
+                    <div class="message-content">
+                        <p>
+                            Hello!👋 What would you like to learn today?
+                        </p>
+                    </div>
+                </div>
+
+
+                <div class="message user-message">
+
+                    <div class="message-content">
+                        <p>
+                            Explain DBMS in simple words
+                        </p>
+                    </div>
+
+                    <div class="avatar">👩‍🎓</div>
+
+                </div>
+
+
+                <div class="message ai-message">
+
+                    <div class="avatar">🤖</div>
+
+                    <div class="message-content">
+                        <p>
+                            DBMS stands for Database Management System.
+                            It is software used to store, manage and
+                            retrieve data efficiently
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Suggested Questions -->
+            <div class="suggestions">
+
+                <p>Try asking:</p>
+
+                <button>Explain OOP concepts</button>
+                <button>What is a database?</button>
+                <button>Help me with Python</button>
+                <button>Explain HTML & CSS</button>
+
+            </div>
+
+
+            <!-- Message Input -->
+            <div class="chat-input">
+
+                <input
+                    type="text"
+                    placeholder="Ask your study question..."
+                >
+
+                <button class="send-btn">
+                    ➤
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="ai-assistant.js"></script>
+
+</body>
+</html>

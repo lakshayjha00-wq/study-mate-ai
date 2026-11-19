@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | StudyMate AI</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <section class="welcome-section">
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                StudyMate <span>AI</span>
+            </div>
+
+            <div class="welcome-content">
+                <div class="study-icon">📚</div>
+                <h1>Welcome back,<br>Future Achiever!</h1>
+                <p>Your personal AI study companion is ready to help
+                   you learn smarter and achieve more.</p>
+
+                <div class="feature">
+                    <span>✓</span> Smart AI Learning
+                </div>
+                <div class="feature">
+                    <span>✓</span> Track Your Progress
+                </div>
+                <div class="feature">
+                    <span>✓</span> Reach Your Goals
+                </div>
+            </div>
+
+            <p class="welcome-footer">Learn smarter. Dream bigger. 💙</p>
+        </section>
+
+        <section class="form-section">
+            <div class="form-card">
+                <div class="mobile-brand">✦ StudyMate AI</div>
+
+                <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+                <h2>Sign in</h2>
+                <p class="subtitle">Welcome back! Please enter your details.</p>
+
+                <form id="loginForm">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="you@example.com" required>
+
+                    <div class="password-heading">
+                        <label for="password">Password</label>
+                        <a href="#" id="forgotPassword">Forgot password?</a>
+                    </div>
+
+                    <div class="password-box">
+                        <input type="password" id="password" name="password"
+                               placeholder="Enter your password" required>
+                        <button type="button" id="togglePassword"
+                                class="show-password">Show</button>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        Sign in <span>→</span>
+                    </button>
+
+                    <p id="loginMessage" class="message" aria-live="polite"></p>
+                </form>
+
+                <p class="signup-text">
+                    Don't have an account?
+                    <a href="register.html">Create account</a>
+                </p>
+
+                <p class="secure-note">🔒 Your learning journey starts here</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const password = document.getElementById("password");
+        const togglePassword = document.getElementById("togglePassword");
+        const loginForm = document.getElementById("loginForm");
+        const loginMessage = document.getElementById("loginMessage");
+
+        togglePassword.addEventListener("click", function () {
+            if (password.type === "password") {
+                password.type = "text";
+                togglePassword.textContent = "Hide";
+            } else {
+                password.type = "password";
+                togglePassword.textContent = "Show";
+            }
+        });
+
+        loginForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+            loginMessage.textContent =
+                "Login will work after we connect the backend.";
+        });
+
+        document.getElementById("forgotPassword")
+            .addEventListener("click", function (event) {
+                event.preventDefault();
+                loginMessage.textContent =
+                    "Password recovery will be added later.";
+            });
+    </script>
+
+</body>
+</html>

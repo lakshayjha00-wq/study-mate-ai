@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #faf8ff;
+    color: #30234b;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    box-shadow: 0 3px 15px rgba(73, 45, 120, 0.07);
+}
+
+.navbar h2 {
+    color: #7041c7;
+    font-size: 22px;
+}
+
+.back-btn {
+    color: #7041c7;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Hero */
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero {
+    margin: 38px 0 50px;
+    padding: 42px;
+    border-radius: 24px;
+    background: linear-gradient(120deg, #eee5ff, #f7f2ff, #e3d7ff);
+    border: 1px solid #e5d9ff;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #8052c9;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 4vw, 46px);
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #8052c9;
+}
+
+.hero-content p {
+    color: #756889;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-bottom: 25px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 13px 19px;
+    background: #7041c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+.primary-btn:hover {
+    background: #5429a5;
+    transform: translateY(-2px);
+}
+
+/* Maths Illustration */
+.math-visual {
+    background: white;
+    border: 1px solid #e7dcff;
+    border-radius: 22px;
+    padding: 32px 18px;
+    text-align: center;
+    box-shadow: 0 12px 28px rgba(91, 57, 153, 0.09);
+}
+
+.equation {
+    color: #7041c7;
+    font-size: clamp(21px, 3vw, 30px);
+    font-weight: 800;
+    padding: 20px 8px;
+    background: #f4efff;
+    border-radius: 13px;
+}
+
+.math-symbols {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.math-symbols span {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    background: #eae1ff;
+    color: #7041c7;
+    border-radius: 12px;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.math-visual > p {
+    color: #8a77a7;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Resources */
+.resources {
+    padding-bottom: 45px;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 9px;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    margin-bottom: 9px;
+}
+
+.section-heading p {
+    color: #81758f;
+    line-height: 1.7;
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 21px;
+}
+
+.resource-card {
+    padding: 27px;
+    background: white;
+    border: 1px solid #ebe3fb;
+    border-radius: 18px;
+    transition: 0.25s ease;
+}
+
+.resource-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 27px rgba(91, 57, 153, 0.1);
+}
+
+.notes-card {
+    border-top: 4px solid #a78bfa;
+}
+
+.quiz-card {
+    border-top: 4px solid #8052c9;
+}
+
+.practice-card {
+    border-top: 4px solid #c4a7f7;
+}
+
+.formula-card {
+    border-top: 4px solid #9673df;
+}
+
+.card-icon {
+    font-size: 33px;
+    margin-bottom: 15px;
+}
+
+.card-label {
+    display: block;
+    color: #9879d3;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    margin-bottom: 9px;
+}
+
+.resource-card h3 {
+    color: #49316f;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.resource-card p {
+    color: #81758f;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.resource-card button,
+.card-btn {
+    display: inline-block;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 9px;
+    background: #7041c7;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.resource-card button:hover,
+.card-btn:hover {
+    background: #5429a5;
+}
+
+/* Message */
+.message {
+    min-height: 25px;
+    margin-top: 24px;
+    text-align: center;
+    color: #7041c7;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    padding: 22px;
+    background: white;
+    border-top: 1px solid #ebe3fb;
+    text-align: center;
+    color: #81758f;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 750px) {
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 28px 22px;
+    }
+
+    .resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 450px) {
+    .navbar {
+        padding: 18px 5%;
+        gap: 10px;
+    }
+
+    .navbar h2 {
+        font-size: 18px;
+    }
+
+    .back-btn {
+        font-size: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 24px;
+    }
+
+    .resource-card {
+        padding: 23px;
+    }
+}

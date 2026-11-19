@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Summarizer & Quiz - StudyMate AI</title>
+
+    <link rel="stylesheet" href="summary-quiz.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            StudyMate <span>AI</span>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">🏠 Dashboard</a>
+
+            <a href="study-material.html">
+                📚 Study Material
+            </a>
+
+            <a href="ai-assistant.html">
+                🤖 AI Assistant
+            </a>
+
+            <a href="summary-quiz.html" class="active">
+                📝 Summarizer & Quiz
+            </a>
+
+            <a href="study-planner.html">
+                📅 Study Planner
+            </a>
+
+            <a href="progress.html">
+                📊 Progress
+            </a>
+
+            <a href="index.html">
+                🚪 Logout
+            </a>
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="page-header">
+
+            <div>
+                <h1>Summarizer & Quiz 📝</h1>
+
+                <p>
+                    Turn your study material into quick notes and quizzes.
+                </p>
+            </div>
+
+            <div class="profile">
+                👩‍🎓
+                <span>Student</span>
+            </div>
+
+        </header>
+
+
+        <!-- Intro Card -->
+        <section class="intro-card">
+
+            <div class="intro-icon">
+                ✨
+            </div>
+
+            <div>
+                <h2>Study smarter, not harder!</h2>
+
+                <p>
+                    Paste your notes below and StudyMate AI will
+                    help you create a simple summary and practice quiz.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Notes Section -->
+        <section class="notes-section">
+
+            <div class="section-title">
+                <h2>📄 Your Study Material</h2>
+
+                <span>
+                    Paste your notes here
+                </span>
+            </div>
+
+
+            <textarea
+                id="notesInput"
+                placeholder="Paste your notes here...
+
+Example:
+DBMS is a software system used to create,
+manage and organize databases..."
+            ></textarea>
+
+
+            <div class="action-buttons">
+
+                <button id="summarizeBtn" class="primary-btn">
+                    ✨ Summarize Notes
+                </button>
+
+                <button id="quizBtn" class="secondary-btn">
+                    📝 Generate Quiz
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Results -->
+        <section class="results-grid">
+
+            <!-- Summary -->
+            <div class="result-card">
+
+                <div class="result-header">
+                    <h2>✨ AI Summary</h2>
+                </div>
+
+                <div id="summaryResult" class="result-content">
+
+                    <div class="empty-state">
+                        <div>📖</div>
+
+                        <p>
+                            Your summary will appear here.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quiz -->
+            <div class="result-card">
+
+                <div class="result-header">
+                    <h2>🧠 Practice Quiz</h2>
+                </div>
+
+                <div id="quizResult" class="result-content">
+
+                    <div class="empty-state">
+                        <div>❓</div>
+
+                        <p>
+                            Your quiz questions will appear here.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="summary-quiz.js"></script>
+
+</body>
+
+</html>

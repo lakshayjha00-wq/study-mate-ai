@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - StudyMate AI</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            StudyMate AI
+        </div>
+
+        <ul class="menu">
+
+            <li>
+                <a href="dashboard.html">📊 Dashboard</a>
+            </li>
+
+            <li>
+                <a href="study-material.html">📚 Study Material</a>
+            </li>
+
+            <li>
+                <a href="ai-assistant.html">🤖 AI Assistant</a>
+            </li>
+
+            <li>
+                <a href="summary-quiz.html">📝 Summarizer & Quiz</a>
+            </li>
+
+            <li>
+                <a href="study-planner.html">🎯 Study Planner</a>
+            </li>
+
+            <li>
+                <a href="progress.html">📈 Progress</a>
+            </li>
+
+        </ul>
+
+        <a href="login.html" class="logout">
+            🚪 Logout
+        </a>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="dashboard">
+
+        <!-- Top Bar -->
+
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Dashboard</h1>
+
+                <p>
+                    Welcome back! Ready to study smarter? 🚀
+                </p>
+            </div>
+
+            <div class="profile">
+                👤 Student
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Card -->
+
+        <section class="welcome-card">
+
+            <div>
+
+                <p>Good to see you! 👋</p>
+
+                <h2>
+                    Let's make today productive.
+                </h2>
+
+                <p>
+                    Keep learning, keep growing and
+                    achieve your study goals.
+                </p>
+
+            </div>
+
+            <div class="welcome-icon">
+                🎓
+            </div>
+
+        </section>
+
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <span>📚</span>
+
+                <div>
+                    <h3 id="subjectCount">6</h3>
+                    <p>Subjects</p>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>📝</span>
+
+                <div>
+                    <h3 id="quizCount">12</h3>
+                    <p>Quizzes Completed</p>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>⏱️</span>
+
+                <div>
+                    <h3 id="studyTimeCount">18h</h3>
+                    <p>Study Time</p>
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span>🎯</span>
+
+                <div>
+                    <h3 id="goalprogress">75%</h3>
+                    <p>Goal Progress</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Dashboard Grid -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- Progress -->
+
+            <div class="dashboard-card progress-card">
+
+                <div class="card-heading">
+
+                    <h2>Study Progress</h2>
+
+                    <a href="#">View Details</a>
+
+                </div>
+
+                <div class="progress-content">
+
+                    <div class="progress-circle">
+                        <span>75%</span>
+                    </div>
+
+                    <div>
+
+                        <h3>Great Progress! 🎉</h3>
+
+                        <p>
+                            You are doing better than
+                            last week.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Today's Goal -->
+
+            <div class="dashboard-card">
+
+                <div class="card-heading">
+                    <h2>Today's Goal</h2>
+
+                    <span id="goalCount">3/4</span>
+                </div>
+
+                <div class="goal">
+
+                    <div class="goal-item completed">
+                        <span>✔</span>
+                        Complete Mathematics notes
+                    </div>
+
+                    <div class="goal-item completed">
+                        <span>✔</span>
+                        Practice JavaScript
+                    </div>
+
+                    <div class="goal-item completed">
+                        <span>✔</span>
+                        Complete one quiz
+                    </div>
+
+                    <div class="goal-item">
+                        <span>○</span>
+                        Revise today's topics
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- Study Planner Summary -->
+
+            <div class="dashboard-card study-plan-summary">
+
+                <div class="card-heading">
+                    <h2>📅 Your Study Plan</h2>
+                </div>
+
+                <div id="plannerTasks">
+
+                    <p>No study tasks added yet.</p>
+
+                </div>
+
+            </div>
+
+            <!-- quick access -->
+
+            <section class="quick-access">
+
+                <h2>Quick Access</h2>
+
+                <div class="quick-container">
+
+                    <a href="study-material.html" class="quick-card">
+                        <span>📚</span>
+                        <h3>Study Material</h3>
+                        <p>Access your notes and PDFs.</p>
+                    </a>
+
+
+                    <a href="ai-assistant.html" class="quick-card">
+                        <span>🤖</span>
+                        <h3>AI Assistant</h3>
+                        <p>Ask AI your study questions.</p>
+                    </a>
+
+
+                    <a href="study-planner.html" class="quick-card">
+                        <span>🎯</span>
+                        <h3>Study Planner</h3>
+                        <p>Plan your study schedule.</p>
+                    </a>
+
+
+                    <a href="progress.html" class="quick-card">
+                        <span>📈</span>
+                        <h3>My Progress</h3>
+                        <p>Check your learning progress.</p>
+                    </a>
+
+                </div>
+
+            </section>
+
+
+    </main>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f8f6ff;
+    color: #292344;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: #ffffff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 4px 18px rgba(86, 52, 150, 0.08);
+}
+
+.navbar h2 {
+    color: #7041c7;
+}
+
+.back-btn {
+    color: #7041c7;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    border: 1px solid #e2d5ff;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #7041c7;
+    color: white;
+}
+
+/* Python Hero */
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero {
+    margin: 38px 0;
+    padding: 42px;
+    background: linear-gradient(135deg, #7041c7, #a78bfa);
+    border-radius: 24px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.subject-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    max-width: 600px;
+    line-height: 1.8;
+    color: #f3edff;
+}
+
+/* Resources */
+.materials {
+    padding-bottom: 40px;
+}
+
+.materials h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: #38235f;
+}
+
+.material-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* Python Cards */
+.material-card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    border: 1px solid #e8deff;
+    box-shadow: 0 6px 20px rgba(91, 57, 153, 0.06);
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.material-card::before {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 4px;
+    background: #8b5cf6;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.material-card:hover {
+    transform: translateY(-6px);
+    border-color: #b69af5;
+    box-shadow: 0 12px 28px rgba(91, 57, 153, 0.13);
+}
+
+.icon {
+    font-size: 35px;
+    margin-bottom: 14px;
+}
+
+.material-card h3 {
+    color: #7041c7;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.material-card p {
+    color: #77718b;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+.material-card button,
+.card-btn {
+    display: inline-block;
+    background: #7041c7;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 19px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.material-card button:hover,
+.card-btn:hover {
+    background: #5429a5;
+    transform: translateY(-2px);
+}
+
+/* Feedback */
+.message {
+    text-align: center;
+    color: #7041c7;
+    font-weight: 600;
+    min-height: 25px;
+    margin: 15px 0 25px;
+}
+
+/* Footer */
+footer {
+    background: white;
+    color: #77718b;
+    text-align: center;
+    padding: 22px;
+    border-top: 1px solid #eee7ff;
+}
+
+/* Responsive */
+@media (max-width: 650px) {
+    .navbar {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+    }
+
+    .container {
+        width: 90%;
+    }
+
+    .hero {
+        padding: 30px 23px;
+        margin: 25px 0;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .material-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .material-card {
+        padding: 23px;
+    }
+}

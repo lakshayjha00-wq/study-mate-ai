@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Other Subjects | StudyMate AI</title>
+    <link rel="stylesheet" href="other-material.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>💜 StudyMate AI</h2>
+        <a href="study-material.html" class="back-btn">← All Subjects</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="hero-icon">📚</span>
+            <p class="highlight">YOUR LEARNING SPACE</p>
+            <h1>Explore More <span>Subjects</span></h1>
+            <p class="hero-description">
+                Discover new concepts, revise important topics and
+                keep learning beyond your main subjects.
+            </p>
+        </section>
+
+        <section class="subject-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Choose Your Subject</h2>
+                    <p>Find the resources you need to study smarter.</p>
+                </div>
+                <span class="subject-count">06 SUBJECTS</span>
+            </div>
+
+            <div class="subject-grid">
+
+                <article class="subject-card">
+                    <div class="subject-top">
+                        <div class="subject-icon math">∑</div>
+                        <span class="subject-no">01</span>
+                    </div>
+                    <h3>Mathematics</h3>
+                    <p>Formulas, numerical problems and important concepts.</p>
+                    <button onclick="showMessage('Mathematics')">
+                        Explore Resources →
+                    </button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-top">
+                        <div class="subject-icon os">⚙️</div>
+                        <span class="subject-no">02</span>
+                    </div>
+                    <h3>Operating Systems</h3>
+                    <p>Processes, memory management and scheduling.</p>
+                    <button onclick="showMessage('Operating Systems')">
+                        Explore Resources →
+                    </button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-top">
+                        <div class="subject-icon cn">🌐</div>
+                        <span class="subject-no">03</span>
+                    </div>
+                    <h3>Computer Networks</h3>
+                    <p>Networking concepts, protocols and architectures.</p>
+                    <button onclick="showMessage('Computer Networks')">
+                        Explore Resources →
+                    </button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-top">
+                        <div class="subject-icon at">🔀</div>
+                        <span class="subject-no">04</span>
+                    </div>
+                    <h3>Automata Theory</h3>
+                    <p>Finite automata, grammars and formal languages.</p>
+                    <button onclick="showMessage('Automata Theory')">
+                        Explore Resources →
+                    </button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-top">
+                        <div class="subject-icon dsa">🧩</div>
+                        <span class="subject-no">05</span>
+                    </div>
+                    <h3>Data Structures & Algorithms</h3>
+                    <p>Arrays, linked lists, trees and algorithm practice.</p>
+                    <button onclick="showMessage('Data Structures & Algorithms')">
+                        Explore Resources →
+                    </button>
+                </article>
+
+                <article class="subject-card">
+                    <div class="subject-top">
+                        <div class="subject-icon aptitude">🧠</div>
+                        <span class="subject-no">06</span>
+                    </div>
+                    <h3>Aptitude & Reasoning</h3>
+                    <p>Logical reasoning, problem-solving and practice questions.</p>
+                    <button onclick="showMessage('Aptitude & Reasoning')">
+                        Explore Resources →
+                    </button>
+                </article>
+
+            </div>
+
+            <div id="message" class="message"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Keep learning. Keep growing. 💜 StudyMate AI © 2026</p>
+    </footer>
+
+    <script>
+        function showMessage(subject) {
+            document.getElementById("message").textContent =
+                subject + " resources will be available soon!";
+        }
+    </script>
+
+</body>
+</html>

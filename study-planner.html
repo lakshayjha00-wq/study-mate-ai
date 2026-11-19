@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner - StudyMate AI</title>
+
+    <link rel="stylesheet" href="study-planner.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            StudyMate <span>AI</span>
+        </div>
+
+        <nav>
+
+            <a href="dashboard.html">
+                🏠 Dashboard
+            </a>
+
+            <a href="study-material.html">
+                📚 Study Material
+            </a>
+
+            <a href="ai-assistant.html">
+                🤖 AI Assistant
+            </a>
+
+            <a href="summary-quiz.html">
+                📝 Summarizer & Quiz
+            </a>
+
+            <a href="study-planner.html" class="active">
+                📅 Study Planner
+            </a>
+
+            <a href="progress.html">
+                📊 Progress
+            </a>
+
+            <a href="index.html">
+                🚪 Logout
+            </a>
+
+        </nav>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="page-header">
+
+            <div>
+                <h1>Study Planner 📅</h1>
+
+                <p>
+                    Plan your study sessions and stay consistent.
+                </p>
+            </div>
+
+            <div class="profile">
+                👩‍🎓
+                <span>Student</span>
+            </div>
+
+        </header>
+
+
+        <!-- Planner Intro -->
+        <section class="planner-intro">
+
+            <div class="planner-icon">
+                📅
+            </div>
+
+            <div>
+                <h2>Plan your day, achieve your goals! 🎯</h2>
+
+                <p>
+                    Create study tasks and keep track of what
+                    you have completed.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Add Task -->
+        <section class="add-task-card">
+
+            <h2>➕ Add Study Task</h2>
+
+            <div class="task-form">
+
+                <div class="input-group">
+
+                    <label for="subject">
+                        Subject
+                    </label>
+
+                    <input
+                        type="text"
+                        id="subject"
+                        placeholder="e.g. DBMS"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="task">
+                        Study Topic
+                    </label>
+
+                    <input
+                        type="text"
+                        id="task"
+                        placeholder="e.g. SQL Joins"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="studyTime">
+                        Study Time
+                    </label>
+
+                    <input
+                        type="time"
+                        id="studyTime"
+                    >
+
+                </div>
+
+
+                <button id="addTaskBtn">
+                    Add Task
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Today's Plan -->
+        <section class="today-plan">
+
+            <div class="section-heading">
+
+                <div>
+                    <h2>📋 Today's Study Plan</h2>
+
+                    <p>
+                        Complete your tasks to stay on track.
+                    </p>
+                </div>
+
+                <span id="taskCount">
+                    0 Tasks
+                </span>
+
+            </div>
+
+
+            <!-- Tasks will appear here -->
+            <div id="taskList">
+
+                <div class="empty-plan">
+
+                    <div>📚</div>
+
+                    <p>
+                        No study tasks added yet.
+                    </p>
+
+                    <span>
+                        Add your first task above!
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="study-planner.js"></script>
+
+</body>
+
+</html>
